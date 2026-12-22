@@ -2,8 +2,6 @@
 
 **Paste a rough idea. It asks a few questions, then gives you a LinkedIn post told as a story, in your voice.** A free skill pack for [Claude Code](https://code.claude.com). It writes; you post.
 
-New here? Read the **[user guide](docs/user-guide.md)**: what it is, installing, your first post, every feature, your files, updating, uninstalling, troubleshooting and FAQ.
-
 ## What it looks like
 
 You type:
@@ -28,6 +26,8 @@ I'd run [number] of these sessions and thought I knew where people look. I didn'
 ```
 
 Anything you didn't tell it stays a `[placeholder]`, listed under the draft. It never makes up a number, a name or an opinion.
+
+New here? Follow [Getting started](docs/getting-started.md).
 
 ## Install
 
@@ -130,11 +130,15 @@ claude plugin uninstall linkedin-story-writer@linkedin-story-writer
 claude plugin marketplace remove linkedin-story-writer
 ```
 
-Start a new Claude Code session afterwards. Your voice and preferences in `~/.linkedin-story-writer/` are kept until you delete that folder. More in the [user guide](docs/user-guide.md#update).
+Start a new Claude Code session afterwards. Your voice and preferences in `~/.linkedin-story-writer/` are kept until you delete that folder. More in [Getting started](docs/getting-started.md#update).
 
 ## Help
 
-Stuck? See [Troubleshooting](docs/user-guide.md#troubleshooting) and the [FAQ](docs/user-guide.md#faq), or open an [issue](https://github.com/uxui-vidhya/linkedin-story-writer/issues/new/choose).
+Stuck? See [Troubleshooting](docs/troubleshooting.md) and the [FAQ](docs/faq.md), or open an [issue](https://github.com/uxui-vidhya/linkedin-story-writer/issues/new/choose).
+
+## Documentation
+
+The full guides are in [docs/](docs/README.md): [getting started](docs/getting-started.md), [how it works](docs/how-it-works.md), [the skills](docs/skills.md), [your voice](docs/voice.md), [tips](docs/tips.md), the [FAQ](docs/faq.md) and [troubleshooting](docs/troubleshooting.md).
 
 ## Contributing
 
