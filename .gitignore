@@ -1,0 +1,16 @@
+# Personal files never belong in this repo
+.linkedin-story-writer/
+drafts/
+.env
+.env.*
+*.local.*
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
