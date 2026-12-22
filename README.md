@@ -27,6 +27,8 @@ I'd run [number] of these sessions and thought I knew where people look. I didn'
 
 Anything you didn't tell it stays a `[placeholder]`, listed under the draft. It never makes up a number, a name or an opinion.
 
+New here? Follow [Getting started](docs/getting-started.md).
+
 ## Install
 
 You need [Claude Code](https://code.claude.com) on a paid Claude plan (Pro, Max, Team or Enterprise).
@@ -113,6 +115,10 @@ python3 skills/check-post/scripts/check_draft.py my-draft.txt
 ## Your files
 
 Your voice, learning notes and saved drafts live in `~/.linkedin-story-writer/` on your computer. Nothing personal is stored in this repo or sent anywhere except to Claude in your own session. See [SECURITY.md](SECURITY.md).
+
+## Documentation
+
+The full guides are in [docs/](docs/README.md): [getting started](docs/getting-started.md), [how it works](docs/how-it-works.md), [the skills](docs/skills.md), [your voice](docs/voice.md), [tips](docs/tips.md), the [FAQ](docs/faq.md) and [troubleshooting](docs/troubleshooting.md).
 
 ## Contributing
 

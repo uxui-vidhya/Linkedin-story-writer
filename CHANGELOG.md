@@ -10,4 +10,5 @@ First public version.
 - `my-voice`: learns a voice from 2-3 of your posts and saves it to `~/.linkedin-story-writer/voice.md`.
 - `event-post`: event recaps that never guess names, titles or details.
 - `remember`: saves lasting corrections to `~/.linkedin-story-writer/learning.md`.
+- Documentation in `docs/`: getting started, how it works, the skills, voice, tips, FAQ and troubleshooting.
 - Installs as a Claude Code plugin, by asking Claude to follow `INSTALL.md`, or by cloning the repo.
