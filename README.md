@@ -2,6 +2,8 @@
 
 **Paste a rough idea. It asks a few questions, then gives you a LinkedIn post told as a story, in your voice.** A free skill pack for [Claude Code](https://code.claude.com). It writes; you post.
 
+New here? Read the **[user guide](docs/user-guide.md)**: what it is, installing, your first post, every feature, your files, updating, uninstalling, troubleshooting and FAQ.
+
 ## What it looks like
 
 You type:
@@ -113,6 +115,26 @@ python3 skills/check-post/scripts/check_draft.py my-draft.txt
 ## Your files
 
 Your voice, learning notes and saved drafts live in `~/.linkedin-story-writer/` on your computer. Nothing personal is stored in this repo or sent anywhere except to Claude in your own session. See [SECURITY.md](SECURITY.md).
+
+## Update or uninstall
+
+From a normal terminal:
+
+```bash
+# update
+claude plugin marketplace update linkedin-story-writer
+claude plugin update linkedin-story-writer@linkedin-story-writer
+
+# uninstall
+claude plugin uninstall linkedin-story-writer@linkedin-story-writer
+claude plugin marketplace remove linkedin-story-writer
+```
+
+Start a new Claude Code session afterwards. Your voice and preferences in `~/.linkedin-story-writer/` are kept until you delete that folder. More in the [user guide](docs/user-guide.md#update).
+
+## Help
+
+Stuck? See [Troubleshooting](docs/user-guide.md#troubleshooting) and the [FAQ](docs/user-guide.md#faq), or open an [issue](https://github.com/uxui-vidhya/linkedin-story-writer/issues/new/choose).
 
 ## Contributing
 
