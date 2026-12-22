@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-story-writer",
+  "description": "Turn a rough idea into a LinkedIn post told as a story. Story Writer asks a few story questions, offers opening lines, writes the draft in your voice, checks it for AI-sounding phrases, and never posts for you.",
+  "version": "0.1.0",
+  "author": {
+    "name": "uxui-vidhya",
+    "url": "https://github.com/uxui-vidhya"
+  },
+  "homepage": "https://github.com/uxui-vidhya/linkedin-story-writer",
+  "repository": "https://github.com/uxui-vidhya/linkedin-story-writer",
+  "license": "MIT",
+  "keywords": ["linkedin", "writing", "storytelling", "ghostwriter", "content", "claude-skills"]
+}
