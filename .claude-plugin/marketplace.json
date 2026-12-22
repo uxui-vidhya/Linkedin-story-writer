@@ -1,0 +1,21 @@
+{
+  "name": "linkedin-story-writer",
+  "owner": {
+    "name": "uxui-vidhya",
+    "url": "https://github.com/uxui-vidhya"
+  },
+  "metadata": {
+    "description": "LinkedIn Story Writer: a LinkedIn writing partner for Claude Code that turns rough notes into story-led posts."
+  },
+  "plugins": [
+    {
+      "name": "linkedin-story-writer",
+      "source": "./",
+      "description": "Six skills: start (how to begin), write-post (rough idea to story-led draft), check-post (AI-tell and LinkedIn checks), my-voice (learn your style from your posts), event-post (accurate event recaps) and remember (remembers your corrections).",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["linkedin", "writing", "storytelling", "ghostwriter", "content", "claude-skills"]
+    }
+  ]
+}

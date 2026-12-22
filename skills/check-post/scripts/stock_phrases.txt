@@ -1,0 +1,46 @@
+# Stock phrases that make a LinkedIn post sound generated.
+# One per line, case-insensitive. Lines starting with # are ignored.
+# Edit freely: this list is meant to grow with your own pet hates.
+delve
+delving
+leverage
+leveraging
+unlock
+unleash
+game-changer
+game changer
+journey
+navigate the landscape
+ever-evolving
+fast-paced world
+in today's world
+it's worth noting
+at the end of the day
+robust
+seamless
+seamlessly
+cutting-edge
+thrilled to announce
+excited to announce
+let that sink in
+here's the thing
+foster
+empower
+elevate
+a testament to
+tapestry
+paradigm shift
+synergy
+deep dive
+moving the needle
+take it to the next level
+in conclusion
+without further ado
+i'm humbled
+humbled and honored
+the power of
+harness
+transformative
+revolutionize
+crucial
+pivotal
