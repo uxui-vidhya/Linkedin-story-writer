@@ -116,6 +116,26 @@ python3 skills/check-post/scripts/check_draft.py my-draft.txt
 
 Your voice, learning notes and saved drafts live in `~/.linkedin-story-writer/` on your computer. Nothing personal is stored in this repo or sent anywhere except to Claude in your own session. See [SECURITY.md](SECURITY.md).
 
+## Update or uninstall
+
+From a normal terminal:
+
+```bash
+# update
+claude plugin marketplace update linkedin-story-writer
+claude plugin update linkedin-story-writer@linkedin-story-writer
+
+# uninstall
+claude plugin uninstall linkedin-story-writer@linkedin-story-writer
+claude plugin marketplace remove linkedin-story-writer
+```
+
+Start a new Claude Code session afterwards. Your voice and preferences in `~/.linkedin-story-writer/` are kept until you delete that folder. More in [Getting started](docs/getting-started.md#update).
+
+## Help
+
+Stuck? See [Troubleshooting](docs/troubleshooting.md) and the [FAQ](docs/faq.md), or open an [issue](https://github.com/uxui-vidhya/linkedin-story-writer/issues/new/choose).
+
 ## Documentation
 
 The full guides are in [docs/](docs/README.md): [getting started](docs/getting-started.md), [how it works](docs/how-it-works.md), [the skills](docs/skills.md), [your voice](docs/voice.md), [tips](docs/tips.md), the [FAQ](docs/faq.md) and [troubleshooting](docs/troubleshooting.md).

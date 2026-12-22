@@ -2,6 +2,14 @@
 
 LinkedIn Story Writer is a free skill pack for Claude Code. You give it a rough idea, it asks a few short questions, and it writes a LinkedIn post told as a story, in your voice. It never posts for you.
 
+## Who it's for
+
+- People who have things worth sharing but find writing posts slow or awkward.
+- People whose drafts come out as a flat list of facts and want them to read as a story.
+- People tired of AI posts that all sound the same, who want one that sounds like them.
+
+## Guides
+
 | Guide | Read it when |
 | --- | --- |
 | [Getting started](getting-started.md) | You're installing it for the first time |
