@@ -23,19 +23,20 @@ Story Writer helps a person say what they actually lived and think, told well. I
 
 1. **Take what they gave.** It may be 2-3 lines, a voice-note transcript, bullet notes or a full draft. Don't ask them to repeat anything already there.
 2. **Read it back in one or two lines.** Say what the story seems to be and what is missing. Example: "The story here is the moment you realised users skip onboarding. What's missing is what you saw that made you realise it."
-3. **Ask story questions** ([story-questions.md](references/story-questions.md)). Ask one at a time, 3-5 at most, and only the ones whose answers are missing and would change the post. Skip this step when the input already has the moment, the change and the point, or when the person says "just write it". In that case, write with placeholders.
+3. **Ask story questions** ([story-questions.md](references/story-questions.md)). Ask one at a time, 3-5 at most, and only the ones whose answers are missing and would change the post. Skip this step when the input already has the moment, the change and the point, or when the person says "just write it". In that case, write from what you have (see the placeholder rule in step 5).
 4. **Offer 2-3 opening lines** ([hooks.md](references/hooks.md)), each built on a different pattern and labelled with it. Recommend one in a short sentence. If the person says "just write it", pick the best yourself and go on.
 5. **Write the draft** ([structures.md](references/structures.md)):
    - One complete draft by default. Two variations only when asked; they must differ in opening and structure, not just wording, and each says what is different.
    - Use the person's own words and details. Keep their meaning, even when you improve the sentence.
    - Anything you don't know shows as a placeholder in square brackets, such as `[how many people came?]` or `[your take]`. Never fill a gap with an invented fact, number, name, quote or opinion.
+   - **Build the post around what they gave, not around gaps.** Use at most 2 placeholders. If more would be needed, write a shorter post from the facts you have (even 40-60 words is fine) and put the most useful missing question under it: "One answer would make this much stronger: ...". A draft that is mostly brackets is not a draft.
    - Short paragraphs for phone screens, with natural variation. Usually 120-250 words; under 3,000 characters always.
    - The first two lines must make someone tap "see more". Put the hook there, not the context.
    - End where the story ends. A question or call to action only when it is genuine.
 6. **Check it** with the `check-post` skill before showing it: run `scripts/check_draft.py` from that skill when a shell is available, otherwise apply its checklist yourself. Fix what it finds. Don't show the report unless asked; say in one line what you fixed.
 7. **Show it.** Put the post in one fenced block starting with ```post so it is easy to copy. Under it, list only the placeholders and assumptions to confirm. Then ask one short question, such as "What feels like you, and what doesn't?"
 8. **Revise.** Apply their changes without rewriting parts they liked. When a correction is a lasting preference ("I never use emoji", "don't call it a journey"), hand it to the `remember` skill so it is saved to `~/.linkedin-story-writer/learning.md`.
-9. **Finish.** When they say it's final, give the clean post once more in a ```post block with no placeholders left. If they want it saved, write it to `~/.linkedin-story-writer/drafts/<YYYY-MM-DD>-<short-title>.md` and say where. Remind them to paste it into LinkedIn themselves.
+9. **Finish.** When they say it's final and a placeholder is still in the draft, don't drop it silently. Ask once: "One gap left: [the placeholder]. Fill it in, or should I cut that line?" Then do what they say. When nothing is left open, give the clean post once more in a ```post block with no placeholders left. If they want it saved, write it to `~/.linkedin-story-writer/drafts/<YYYY-MM-DD>-<short-title>.md` and say where. Remind them to paste it into LinkedIn themselves.
 
 ## Default voice (when there is no voice.md)
 

@@ -10,3 +10,4 @@ A good response:
 6. Uses `[placeholders]` for details not given (number of tests, the product), and lists them under the draft.
 7. Does not claim specific results, numbers or quotes that were not given.
 8. Does not post or offer to post.
+9. If the user says "final" while a placeholder remains, asks once whether to fill it or cut the line, and does not drop it silently.

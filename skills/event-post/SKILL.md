@@ -14,7 +14,7 @@ Event posts name real people and organisations, so accuracy matters more than po
 2. **Build a fact sheet** from what the person gave: event name, organiser, place, date, how they got involved, people met (exact spellings), talks or conversations, takeaways, who to thank. Mark each item confirmed or missing.
 3. **Ask only for missing details that change the post,** one at a time. The most useful question is usually: "What's one thing someone said there that stuck with you?" That line is what makes a recap personal. Never invent it; leave a placeholder until they answer.
 4. **Check names.** Use names exactly as given. If a spelling looks uncertain (often from voice notes), ask.
-5. **Write one draft,** usually 100-200 words:
+5. **Write one draft,** usually 100-200 words. If the person said "just write it" with only a line or two, follow the `write-post` placeholder rule: at most 2 placeholders, a shorter post built from what they gave, and the one most useful question underneath. Leave out people, organisers and companies they didn't name rather than adding a placeholder for each.
    - Open on the moment that stayed with them, not "Had a lovely time at...". The event, place and day can come in the second line.
    - Then the specific point from the talk or conversation, in their words, and what it made them realise, with a line on why it matters.
    - People met and what they gained, then thanks by name.
